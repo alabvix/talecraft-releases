@@ -13,6 +13,73 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
 
 ---
 
+## 0.3.0 — publicado em 29/11/2026 (Windows; Linux e macOS em preparação)
+
+**Foco:** a **escrita dentro do aplicativo**, os **mapas por escala** e o
+acabamento de uso diário. Esta build reúne tudo o que veio depois da 0.1.0
+build 4. O instalador fica no site:
+<https://alabvix.github.io/talecraft-site/download.html>.
+
+### Destaques para o post
+
+1. **O capítulo agora é escrito no TaleCraft.** A aba **Escrita** tem editor
+   rico, contador de palavras, autosave e uma tela cheia para focar.
+2. **O mundo ganhou mapas de verdade.** Mundo, Região, Cidade, Bairro e
+   Prédio/Casa, com plantas, polígonos, ligações, cômodos e portas.
+3. **Cada livro pode ter vários mundos.** As localidades entram no cenário dos
+   capítulos e o mesmo capítulo aceita mais de um cenário.
+4. **O aplicativo ficou mais confortável.** Escala de leitura, menu retrátil e
+   aviso antes de sair com alterações não salvas.
+
+### Escrita de capítulos
+
+- Editor rico com negrito, itálico, sublinhado, parágrafo, títulos 1 e 2,
+  listas, citação, alinhamento, desfazer/refazer e limpar formatação.
+- Contador de palavras e caracteres, estado **Salvando… / Salvo / Falha ao
+  salvar** e autosave.
+- **Maximizar** abre o editor em tela cheia; o botão de sair ou `Esc` retornam.
+- O texto é gravado separadamente dos metadados do capítulo.
+
+### Mapas
+
+- Cinco escalas com editor próprio e cinco fundos.
+- Localidades arrastáveis, criação pelo canvas, polígonos com edição de arestas
+  e nós, ligações rotuladas, apagar, desfazer/refazer, pan e zoom.
+- Em **Cidade** e **Bairro**, plantas de ruas e quadras; em **Prédio/Casa**,
+  cômodos retangulares e portas presas às paredes.
+- A aba **Mapas** do livro consulta os mapas em modo somente leitura; o PDF do
+  Mundo inclui os mapas com conteúdo.
+
+### Livro, personagens e uso diário
+
+- Um ou mais mundos por livro, com entradas e localidades na página do livro.
+- Vários cenários por capítulo, com caminho completo e ordem de inclusão.
+- **Novo personagem** e **Novo mundo** criam e associam direto no livro.
+- Filtro de personagens por livro, **Sem livro** ou **Todos**.
+- **Configurações** com cinco níveis de escala de leitura.
+- **Menu lateral retrátil**, com o estado preservado.
+- Guarda de alterações pendentes em formulários, modais, navegação e fechamento.
+
+### Notas técnicas
+
+- Versão **0.3.0**; banco na migração **v26**.
+- `capitulo.texto` (HTML) e `salvar_texto_capitulo`; o editor Tiptap é carregado
+  sob demanda.
+- Mapas em `mapa`, `mapa_localidade`, `mapa_forma`, `mapa_ligacao` e
+  `mapa_porta`.
+- **188 testes Rust**, `cargo fmt` e Clippy limpos; verificadores RF019, RF020,
+  RF022, RF023 e RF024 aprovados.
+- Instalador NSIS gerado com `npm run tauri build -- --bundles nsis`.
+
+### Download
+
+- Windows: `TaleCraft_0.3.0_x64-setup.exe` em
+  <https://alabvix.github.io/talecraft-site/download.html>.
+- `SHA256SUMS.txt` na mesma pasta.
+- Linux e macOS: em preparação.
+
+---
+
 ## 0.1.0 build 4 — publicado em 24/11/2026 (Windows; Linux e macOS em preparação)
 
 **Foco:** o **mundo do livro**, as **localidades**, os **mapas do mundo** e o
