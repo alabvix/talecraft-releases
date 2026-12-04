@@ -13,7 +13,7 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
 
 ---
 
-## 0.4.0 - publicado em 03/12/2026 (Windows; Linux e macOS em preparação)
+## 0.4.0 - publicado em 03/12/2026 (Windows e Linux; macOS em preparação)
 
 **Foco:** o **Sistema Planetário** dos Mapas do Mundo e o novo gênero
 **Ficção Histórica**. O instalador continua no site:
@@ -61,15 +61,18 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
   **v31**.
 - **201 testes Rust**, `cargo fmt` e Clippy limpos.
 - `verificar-rf011` **44/44** e `verificar-rf025` **22/22**.
-- Instalador NSIS com **2.730.672 bytes** (2,60 MiB).
-- SHA-256: `1a471de13b6f5c453195fb88a007261cb3191ad142f2bfa73846dea64c5c5678`.
+- Instalador Windows NSIS com **2.730.672 bytes** (2,60 MiB).
+  SHA-256: `1a471de13b6f5c453195fb88a007261cb3191ad142f2bfa73846dea64c5c5678`.
+- Pacote Linux DEB `amd64` com **3.292.640 bytes** (3,14 MiB).
+  SHA-256: `1ef5f22c8b407217cea296750e66f92d2d3fad25d58e63afa8715f6317eb0152`.
 
 ### Download
 
-- Windows: `TaleCraft_0.4.0_x64-setup.exe` em
-  <https://alabvix.github.io/talecraft-site/download.html>.
+- Windows: `TaleCraft_0.4.0_x64-setup.exe`.
+- Linux: `TaleCraft_0.4.0_amd64.deb`.
+- Página: <https://alabvix.github.io/talecraft-site/download.html>.
 - `SHA256SUMS.txt` na mesma pasta.
-- Linux e macOS: em preparação.
+- macOS: em preparação.
 
 ---
 

@@ -8,7 +8,8 @@ oficial; as releases antigas continuam aqui como histórico.
 ## Baixar
 
 - **Página de download:** <https://alabvix.github.io/talecraft-site/download.html>
-- **Arquivo:** `TaleCraft_0.4.0_x64-setup.exe` (Windows 10/11, 64 bits)
+- **Windows:** `TaleCraft_0.4.0_x64-setup.exe` (Windows 10/11, 64 bits)
+- **Linux:** `TaleCraft_0.4.0_amd64.deb` (amd64, Debian/Ubuntu)
 - **Checksum:** `SHA256SUMS.txt` na mesma pasta
 
 A versão **0.4.0** traz o **Sistema Planetário** nos mapas, com fundos Negro e
@@ -16,8 +17,8 @@ Branco, corpos celestes e variantes, além do gênero **Ficção Histórica** co
 onze subgêneros. Continuam presentes a escrita de capítulos com editor rico, os
 mapas por escala (incluindo cômodos e portas), o livro com vários mundos, as
 configurações de leitura, o menu retrátil e a proteção contra alterações não
-salvas. Por enquanto, o instalador publicado é **somente para Windows**; Linux e
-macOS entram nas próximas builds.
+salvas. Os instaladores publicados são de **Windows** e **Linux**; **macOS**
+entra numa próxima build.
 
 O histórico das builds, com a base dos posts do Substack, fica em
 [CHANGELOG.md](CHANGELOG.md). As notas completas desta versão estão em
@@ -34,6 +35,22 @@ O histórico das builds, com a base dos posts do Substack, fica em
 
 Requisitos: **Windows 10 ou 11, 64 bits**. O instalador cuida do WebView2
 quando necessário.
+
+## Instalar no Linux
+
+1. Baixe o `TaleCraft_0.4.0_amd64.deb`.
+2. Instale pelo gerenciador de pacotes ou pelo terminal:
+
+   ```bash
+   sudo apt install ./TaleCraft_0.4.0_amd64.deb
+   ```
+
+3. Abra o **TaleCraft** pelo menu de aplicativos.
+
+O pacote é **amd64** e foi preparado para distribuições baseadas em
+**Debian/Ubuntu**; o `apt` resolve as dependências do WebKitGTK quando
+necessário. Confira a integridade com
+`sha256sum TaleCraft_0.4.0_amd64.deb`.
 
 ## Onde ficam os dados
 
@@ -71,10 +88,10 @@ Nenhum dado é enviado para servidores.
 
 ## Limitações conhecidas
 
-- **Assinatura:** o instalador não é assinado digitalmente; o SmartScreen pode
-  exibir um aviso.
-- **Plataformas:** somente Windows nesta build. Linux e macOS ainda não têm
-  instalador publicado.
+- **Assinatura:** os instaladores não são assinados digitalmente; o SmartScreen
+  pode exibir um aviso no Windows.
+- **Plataformas:** Windows e Linux nesta build. macOS ainda não tem instalador
+  publicado.
 - **Exportação em PDF:** exclusiva do Windows (WebView2).
 - **Arte de mundo:** não há arte própria; a ficha do mundo mostra o placeholder
   real quando não há imagem cadastrada.
