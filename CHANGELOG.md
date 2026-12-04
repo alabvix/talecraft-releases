@@ -13,7 +13,67 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
 
 ---
 
-## 0.3.0 — publicado em 29/11/2026 (Windows; Linux e macOS em preparação)
+## 0.4.0 - publicado em 03/12/2026 (Windows; Linux e macOS em preparação)
+
+**Foco:** o **Sistema Planetário** dos Mapas do Mundo e o novo gênero
+**Ficção Histórica**. O instalador continua no site:
+<https://alabvix.github.io/talecraft-site/download.html>.
+
+### Destaques para o post
+
+1. **O mundo agora chega ao espaço.** O Sistema Planetário é a sexta escala dos
+   mapas, com fundos Negro e Branco, órbitas, dez tipos de corpo celeste e
+   variantes de desenho.
+2. **As estrelas e os planetas entram na árvore.** Cada mapa cria um **Sistema
+   Estelar**, e os corpos ficam organizados como filhos dele.
+3. **O livro ganhou Ficção Histórica.** O sétimo gênero chega com onze
+   subgêneros, e o listbox de gêneros fica em ordem alfabética.
+4. **A cartografia continua completa.** As escalas Mundo, Região, Cidade,
+   Bairro e Prédio/Casa seguem com plantas, polígonos, ligações, cômodos e portas.
+
+### Sistema Planetário
+
+- Fundos **Negro** (padrão) e **Branco**, com órbitas concêntricas centralizadas
+  na estrela.
+- Dez tipos de corpo celeste: **Estrela**, **Planeta Habitável**, **Planeta
+  Inóspito**, **Lua**, **Asteroide**, **Agrupamento de Asteroides**, **Estação
+  Espacial**, **Anomalia Cósmica**, **Buraco Negro** e **Nuvem de Poeira**.
+- Quatro variantes fixas de desenho para cada tipo, escolhidas numa grade visual.
+- O mapa cria um nó **Sistema Estelar** filho do mundo e ancora os corpos nele;
+  um mundo pode ter vários sistemas.
+- Nome completo com quebra de linha, redimensionamento proporcional (40 a 400),
+  painel de **Descrição** somente leitura e auto-save a cada 10 segundos.
+
+### Ficção Histórica
+
+- Novo gênero principal com onze subgêneros: **Adulto**, **Gótico**,
+  **Aventura**, **Fantasia**, **Gore**, **Sobrenatural**, **Noir**, **Comédia**,
+  **Político**, **Militar** e **Distopia**.
+- Listbox de gêneros em ordem alfabética: Aventura, Fantasia, Ficção Científica,
+  Ficção Histórica, Suspense, Terror e Thriller.
+- A migração **v31** preserva `tipo_narrativa`, subgêneros, elenco, capítulos,
+  humor e vínculos com mundos.
+
+### Notas técnicas
+
+- Versão **0.4.0**; banco na migração **v31**.
+- Sistema Planetário nas migrações **v27 a v30**; gênero Ficção Histórica na
+  **v31**.
+- **201 testes Rust**, `cargo fmt` e Clippy limpos.
+- `verificar-rf011` **44/44** e `verificar-rf025` **22/22**.
+- Instalador NSIS com **2.730.672 bytes** (2,60 MiB).
+- SHA-256: `1a471de13b6f5c453195fb88a007261cb3191ad142f2bfa73846dea64c5c5678`.
+
+### Download
+
+- Windows: `TaleCraft_0.4.0_x64-setup.exe` em
+  <https://alabvix.github.io/talecraft-site/download.html>.
+- `SHA256SUMS.txt` na mesma pasta.
+- Linux e macOS: em preparação.
+
+---
+
+## 0.3.0 - publicado em 29/11/2026 (Windows; Linux e macOS em preparação)
 
 **Foco:** a **escrita dentro do aplicativo**, os **mapas por escala** e o
 acabamento de uso diário. Esta build reúne tudo o que veio depois da 0.1.0
