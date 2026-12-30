@@ -9,7 +9,7 @@ oficial; as releases antigas continuam aqui como histórico.
 
 - **Página de download:** <https://alabvix.github.io/talecraft-site/download.html>
 - **Windows:** `TaleCraft_0.5.0_x64-setup.exe` (Windows 10/11, 64 bits)
-- **Linux:** `TaleCraft_0.4.0_amd64.deb` (amd64, Debian/Ubuntu; build 0.4.0)
+- **Linux:** `TaleCraft_0.5.0_amd64.deb` (amd64, Debian/Ubuntu)
 - **Checksum:** `SHA256SUMS.txt` na mesma pasta
 
 A versão **0.5.0** traz a **exportação do livro** em HTML, Markdown, DOCX e PDF:
@@ -20,8 +20,8 @@ busca e múltipla escolha; e os capítulos podem ser arrastados entre as colunas
 de planejamento. Continuam presentes os mapas por escala, o Sistema Planetário,
 a escrita de capítulos, os gráficos, os vários mundos por livro, as
 configurações de leitura, o menu retrátil e a proteção contra alterações não
-salvas. O instalador 0.5.0 é de **Windows**; o pacote **Linux** disponível é a
-**0.4.0**, e **macOS** entra numa próxima build.
+salvas. Os instaladores publicados são de **Windows** e **Linux**; **macOS**
+entra numa próxima build.
 
 O histórico das builds, com a base dos posts do Substack, fica em
 [CHANGELOG.md](CHANGELOG.md). As notas completas desta versão estão em
@@ -41,14 +41,11 @@ quando necessário.
 
 ## Instalar no Linux
 
-O pacote Linux disponível é a build **0.4.0**; a 0.5.0 para Linux será
-publicada em seguida.
-
-1. Baixe o `TaleCraft_0.4.0_amd64.deb`.
+1. Baixe o `TaleCraft_0.5.0_amd64.deb`.
 2. Instale pelo gerenciador de pacotes ou pelo terminal:
 
    ```bash
-   sudo apt install ./TaleCraft_0.4.0_amd64.deb
+   sudo apt install ./TaleCraft_0.5.0_amd64.deb
    ```
 
 3. Abra o **TaleCraft** pelo menu de aplicativos.
@@ -56,7 +53,7 @@ publicada em seguida.
 O pacote é **amd64** e foi preparado para distribuições baseadas em
 **Debian/Ubuntu**; o `apt` resolve as dependências do WebKitGTK quando
 necessário. Confira a integridade com
-`sha256sum TaleCraft_0.4.0_amd64.deb`.
+`sha256sum TaleCraft_0.5.0_amd64.deb`.
 
 ## Onde ficam os dados
 
@@ -87,8 +84,8 @@ Nenhum dado é enviado para servidores.
 
 - **Assinatura:** os instaladores não são assinados digitalmente; o SmartScreen
   pode exibir um aviso no Windows.
-- **Plataformas:** Windows na 0.5.0; Linux permanece na 0.4.0 até a próxima
-  publicação. macOS ainda não tem instalador publicado.
+- **Plataformas:** Windows e Linux nesta build. macOS ainda não tem instalador
+  publicado.
 - **Exportação em PDF:** exclusiva do Windows (WebView2); HTML, Markdown e DOCX
   funcionam nas demais plataformas.
 - **Arte de mundo:** não há arte própria; a ficha do mundo mostra o placeholder

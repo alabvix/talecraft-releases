@@ -1,9 +1,8 @@
-# TaleCraft 0.5.0 - build de teste (Windows)
+# TaleCraft 0.5.0 - build de teste (Windows e Linux)
 
 Build focada na **exportação do livro** e em melhorias do Worldbuilding, da
-seleção de cenários e do quadro de capítulos. O instalador desta versão é de
-**Windows**; o pacote **Linux** disponível no site continua sendo a **0.4.0**.
-**macOS** segue em preparação.
+seleção de cenários e do quadro de capítulos. Os instaladores publicados são de
+**Windows** e **Linux**; **macOS** segue em preparação.
 
 ## Novidades desta versão
 
@@ -39,16 +38,16 @@ seleção de cenários e do quadro de capítulos. O instalador desta versão é 
   - Tamanho: **2.800.400 bytes** (2,67 MiB)
   - SHA-256:
     `0451f91dddfc1d7a238f4fb0b321ee6e5b41cb8417ad5b55f47f53c2545badbe`
-- **Linux:** `TaleCraft_0.4.0_amd64.deb` (build 0.4.0, disponível no site)
-  - Tamanho: **3.292.640 bytes** (3,14 MiB)
+- **Linux:** `TaleCraft_0.5.0_amd64.deb`
+  - Tamanho: **3.385.144 bytes** (3,23 MiB)
   - SHA-256:
-    `1ef5f22c8b407217cea296750e66f92d2d3fad25d58e63afa8715f6317eb0152`
+    `b8c0b5f2d71f5ae0c4b77e743a0b6cf167c573309f62ae55d87b97eb1b2437ce`
 - Checksum: `SHA256SUMS.txt` na mesma pasta dos instaladores.
 
 | Arquivo | Plataforma | Observação |
 | --- | --- | --- |
 | `TaleCraft_0.5.0_x64-setup.exe` | Windows 10/11 64 bits | Instalador NSIS, sem administrador. |
-| `TaleCraft_0.4.0_amd64.deb` | Linux amd64 | Pacote DEB para Debian/Ubuntu; build 0.4.0. |
+| `TaleCraft_0.5.0_amd64.deb` | Linux amd64 | Pacote DEB para Debian/Ubuntu. |
 | `SHA256SUMS.txt` | Windows/Linux | Hashes SHA-256 para conferir a integridade. |
 
 ## Instalação no Windows
@@ -65,15 +64,18 @@ necessário.
 
 ## Instalação no Linux
 
-O pacote Linux disponível é a build **0.4.0**:
+1. Baixe o `TaleCraft_0.5.0_amd64.deb` na página de download.
+2. Instale pelo gerenciador de pacotes ou pelo terminal:
 
-```bash
-sudo apt install ./TaleCraft_0.4.0_amd64.deb
-```
+   ```bash
+   sudo apt install ./TaleCraft_0.5.0_amd64.deb
+   ```
 
-A build **0.5.0 para Linux** será publicada em seguida. O pacote é **amd64**,
-para distribuições baseadas em **Debian/Ubuntu**. Para conferir a integridade,
-rode `sha256sum TaleCraft_0.4.0_amd64.deb`.
+3. Abra o **TaleCraft** pelo menu de aplicativos.
+
+O pacote é **amd64**, para distribuições baseadas em **Debian/Ubuntu**. O `apt`
+resolve as dependências do WebKitGTK quando necessário. Para conferir a
+integridade, rode `sha256sum TaleCraft_0.5.0_amd64.deb`.
 
 ## O que testar nesta versão
 
@@ -100,14 +102,13 @@ rode `sha256sum TaleCraft_0.4.0_amd64.deb`.
 - DOCX gerado em Office Open XML real, empacotado em ZIP com a crate `zip`.
 - PDF gerado pelo WebView2 (`PrintToPdf`), exclusivo do Windows.
 - Instalador Windows NSIS gerado com `npm run tauri build -- --bundles nsis`.
+- Pacote Linux DEB `amd64` (`TaleCraft_0.5.0_amd64.deb`).
 
 ## Limitações conhecidas
 
 - Os instaladores não são assinados digitalmente; o SmartScreen pode exibir um
   aviso no Windows.
-- A build 0.5.0 publicada é para Windows; Linux permanece na 0.4.0 até a próxima
-  publicação.
-- macOS ainda não tem instalador publicado.
+- Windows e Linux nesta build. macOS ainda não tem instalador publicado.
 - A exportação em PDF depende do WebView2 e é exclusiva do Windows; HTML,
   Markdown e DOCX funcionam nas demais plataformas.
 - A arte de mundo continua opcional; sem imagem, a ficha mostra o placeholder

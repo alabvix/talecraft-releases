@@ -13,7 +13,7 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
 
 ---
 
-## 0.5.0 - publicado em 30/12/2026 (Windows; Linux permanece na 0.4.0)
+## 0.5.0 - publicado em 30/12/2026 (Windows e Linux; macOS em preparação)
 
 **Foco:** a **exportação do livro** em HTML, Markdown, DOCX e PDF e melhorias no
 Worldbuilding, na seleção de cenários e no quadro de capítulos. O instalador
@@ -64,8 +64,7 @@ continua no site:
   `verificar-rf017` **32/32**, `verificar-rf018` **18/18**,
   `verificar-rf019` **47/47** e `openspec validate --all` **24/24**.
 - Instalador Windows NSIS: `TaleCraft_0.5.0_x64-setup.exe` (2.800.400 bytes).
-- O pacote Linux disponível continua sendo `TaleCraft_0.4.0_amd64.deb`; a build
-  0.5.0 para Linux será publicada em seguida.
+- Pacote Linux DEB `amd64`: `TaleCraft_0.5.0_amd64.deb` (3.385.144 bytes).
 
 ---
 
