@@ -13,6 +13,62 @@ Histórico das builds de teste do TaleCraft, uma seção por versão/build.
 
 ---
 
+## 0.5.0 - publicado em 30/12/2026 (Windows; Linux permanece na 0.4.0)
+
+**Foco:** a **exportação do livro** em HTML, Markdown, DOCX e PDF e melhorias no
+Worldbuilding, na seleção de cenários e no quadro de capítulos. O instalador
+continua no site:
+<https://alabvix.github.io/talecraft-site/download.html>.
+
+### Destaques para o post
+
+1. **O livro saiu do aplicativo.** Exporte o **Planejamento** (dados do livro e
+   de cada capítulo, sem a escrita) ou o **Livro** (título e capítulos escritos)
+   em HTML, Markdown, DOCX e PDF.
+2. **Worldbuilding do livro mais completo.** A aba **Mapas** agora lista todos os
+   mapas em cards, com **Novo mapa** e editor, e a aba **Facções** apareceu no
+   mundo do livro.
+3. **Escolher cenário ficou mais fácil.** Uma modal responsiva com busca e
+   seleção múltipla substituiu o listbox; as localidades já adicionadas continuam
+   visíveis com o selo **Já adicionado**.
+4. **Capítulos mais fluidos.** Arraste os capítulos livremente entre Esboço,
+   Rascunho, Revisão e Finalizado; o status é atualizado ao soltar.
+
+### Exportação do livro
+
+- **Planejamento:** Dados do Livro, Dados do Capítulo, Dados Complementares e
+  Personagens do Capítulo — sem o texto da aba Escrita.
+- **Livro:** título e capítulos escritos, em ordem numérica, com parágrafos,
+  títulos, listas, citações e formatação inline.
+- Formatos: **HTML**, **Markdown (.md)**, **Word (.docx)** e **PDF**.
+- DOCX em Office Open XML real, empacotado em ZIP; PDF pelo WebView2 no Windows.
+- Campos vazios omitidos e capítulos sem escrita ignorados no Livro.
+
+### Worldbuilding, cenários e capítulos
+
+- **Mapas no livro:** cards com todos os mapas, **Novo mapa**, editor e exclusão,
+  com guarda de alterações pendentes ao trocar de categoria ou mundo.
+- **Facções no livro:** listagem, **Nova Facção** e **Editar** no mundo da aba.
+- **Seleção de cenários:** modal com busca por nome, caminho, tipo ou mundo,
+  seleção múltipla e ordem de inclusão; localidades já adicionadas ficam
+  desabilitadas e visíveis.
+- **Ordem das localidades:** hierarquia e grandeza do tipo (Mundo, Região,
+  Cidade, Bairro, Prédio/Casa e cômodos), com ordem alfabética entre irmãos.
+- **Arraste de capítulos:** por ponteiro, com fantasma visual, destaque da coluna
+  e cancelamento por `Esc`.
+
+### Notas técnicas
+
+- Versão **0.5.0**; banco na **v31**, sem migração nova.
+- **206 testes Rust**; `verificar-rf026` **7/7**, `verificar-rf015` **32/32**,
+  `verificar-rf017` **32/32**, `verificar-rf018` **18/18**,
+  `verificar-rf019` **47/47** e `openspec validate --all` **24/24**.
+- Instalador Windows NSIS: `TaleCraft_0.5.0_x64-setup.exe` (2.800.400 bytes).
+- O pacote Linux disponível continua sendo `TaleCraft_0.4.0_amd64.deb`; a build
+  0.5.0 para Linux será publicada em seguida.
+
+---
+
 ## 0.4.0 - publicado em 03/12/2026 (Windows e Linux; macOS em preparação)
 
 **Foco:** o **Sistema Planetário** dos Mapas do Mundo e o novo gênero
